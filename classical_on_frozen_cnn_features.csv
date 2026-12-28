@@ -1,0 +1,7 @@
+features,classifier,best_C,val_acc,test_acc,test_macro_f1
+resnet18 frozen,LogReg,0.1,0.702,0.726,0.71
+resnet18 frozen,SVM,1.0,0.772,0.642,0.625
+resnet50 frozen,LogReg,0.1,0.789,0.684,0.667
+resnet50 frozen,SVM,10.0,0.649,0.568,0.565
+efficientnet_b0 frozen,LogReg,0.1,0.842,0.779,0.765
+efficientnet_b0 frozen,SVM,10.0,0.754,0.705,0.687

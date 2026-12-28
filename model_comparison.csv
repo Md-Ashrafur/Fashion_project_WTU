@@ -1,0 +1,5 @@
+arch,best_val_acc,test_acc
+resnet18,0.772,0.653
+resnet50,0.842,0.684
+efficientnet_b0,0.86,0.705
+SVM + ResNet18 features,0.772,0.642

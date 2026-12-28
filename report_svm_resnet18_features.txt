@@ -1,0 +1,16 @@
+              precision    recall  f1-score   support
+
+       Dress      0.556     0.556     0.556         9
+      Hoodie      0.522     1.000     0.686        12
+      Jacket      0.857     0.545     0.667        11
+    Leggings      0.600     0.667     0.632         9
+        Robe      0.857     0.857     0.857         7
+      Romper      0.385     0.500     0.435        10
+      Shorts      0.625     0.556     0.588         9
+       Skirt      1.000     0.125     0.222         8
+     Sweater      0.750     0.750     0.750         8
+  Sweatpants      1.000     0.750     0.857        12
+
+    accuracy                          0.642        95
+   macro avg      0.715     0.631     0.625        95
+weighted avg      0.711     0.642     0.631        95
